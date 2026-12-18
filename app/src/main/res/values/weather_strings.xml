@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="weather_title">Погода в городе</string>
+    <string name="weather_select_city">Город</string>
+    <string name="weather_moscow">Москва</string>
+    <string name="weather_spb">Санкт-Петербург</string>
+    <string name="weather_kazan">Казань</string>
+    <string name="weather_refresh">Обновить</string>
+    <string name="weather_back">Назад</string>
+    <string name="weather_loading">Загружаем температуру…</string>
+    <string name="weather_refreshing">Обновляем. Пока показаны сохранённые данные.</string>
+    <string name="weather_error">Не удалось загрузить температуру. Проверьте подключение и попробуйте снова.</string>
+    <string name="weather_cached">Не удалось обновить. Показаны сохранённые данные.</string>
+    <string name="weather_ready">Текущая температура по данным модели</string>
+    <string name="weather_values">%1$.1f °C\n%2$.1f °F\n%3$.1f K</string>
+    <string name="weather_time">Время данных в городе: %1$s</string>
+    <string name="weather_source">Источник: https://open-meteo.com/</string>
+</resources>

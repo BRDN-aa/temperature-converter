@@ -1,0 +1,15 @@
+<resources>
+    <color name="page">#121B28</color>
+    <color name="paper">#1B2837</color>
+    <color name="ink">#EDF3FA</color>
+    <color name="muted">#AABDD4</color>
+    <color name="line">#43566D</color>
+    <color name="accent">#7EAEF5</color>
+    <color name="on_accent">#122541</color>
+    <color name="warm_page">#302120</color>
+    <color name="warm_card">#432B28</color>
+    <color name="warm_line">#A66860</color>
+    <color name="cold_page">#18283B</color>
+    <color name="cold_card">#213953</color>
+    <color name="cold_line">#6892B8</color>
+</resources>

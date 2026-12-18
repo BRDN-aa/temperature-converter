@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Конвертер температур</string>
+    <string name="about">Об авторе</string>
+    <string name="value_hint">Например, −40</string>
+    <string name="value_label">Температура</string>
+    <string name="from_label">Из единицы</string>
+    <string name="to_label">В единицу</string>
+    <string name="celsius">°C</string>
+    <string name="fahrenheit">°F</string>
+    <string name="kelvin">K</string>
+    <string name="convert">Перевести</string>
+    <string name="result_label">Результат</string>
+    <string name="result_format">%1$s %2$s</string>
+    <string name="invalid_number">Введите число</string>
+    <string name="below_absolute_zero">Температура ниже абсолютного нуля</string>
+    <string name="back">Назад</string>
+    <string name="avatar">Аватар автора</string>
+    <string name="about_text">Индивидуальный проект на тему «Конвертер температур» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовил студент Бердников Александр Александрович группы 408-ИС-23.\n\nРуководитель проекта: Кусков Федор Витальевич.</string>
+</resources>

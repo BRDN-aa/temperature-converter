@@ -1,0 +1,15 @@
+<resources>
+    <string name="save_conversion">Сохранить результат</string>
+    <string name="history">История</string>
+    <string name="settings">Настройки</string>
+    <string name="default_units_help">Эти единицы подставятся в новый конвертер при следующем запуске.</string>
+    <string name="save_defaults">Сохранить настройки</string>
+    <string name="statistics">Статистика</string>
+    <string name="stats_totals">Сохранено расчётов: %1$d · В избранном: %2$d</string>
+    <string name="stats_pair">%1$s: %2$d</string>
+    <string name="reminder_settings">Напоминание</string>
+    <string name="weather_feature">Температура в городе</string>
+    <string name="saved_conversion">Расчёт сохранён</string>
+    <string name="save_failed">Не удалось сохранить расчёт</string>
+    <string name="demo_backup">Резервная копия (учебный сервер)</string>
+</resources>

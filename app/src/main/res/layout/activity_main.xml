@@ -1,0 +1,69 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/screen"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/page" android:focusableInTouchMode="true">
+
+    <TextView android:id="@+id/title" style="@style/TitleText" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp" android:layout_marginTop="16dp" android:text="@string/app_name"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView android:layout_width="0dp" android:layout_height="0dp" android:clipToPadding="false"
+        android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="16dp"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title" app:layout_constraintBottom_toBottomOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingTop="18dp">
+            <TextView style="@style/LabelText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:labelFor="@+id/inputValue"
+                android:text="@string/value_label" />
+            <EditText android:id="@+id/inputValue" android:layout_width="match_parent"
+                android:layout_height="52dp" android:layout_marginTop="6dp" android:paddingStart="12dp"
+                android:paddingEnd="12dp" android:background="@drawable/panel_neutral"
+                android:hint="@string/value_hint" android:inputType="numberSigned|numberDecimal"
+                android:maxLines="1" android:textColor="@color/ink" android:textSize="21sp" />
+            
+            <TextView style="@style/LabelText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/from_label" />
+            <RadioGroup android:id="@+id/fromGroup" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal" android:checkedButton="@+id/fromC">
+                <RadioButton android:id="@+id/fromC" style="@style/UnitOption" android:text="@string/celsius" />
+                <RadioButton android:id="@+id/fromF" style="@style/UnitOption" android:text="@string/fahrenheit" />
+                <RadioButton android:id="@+id/fromK" style="@style/UnitOption" android:text="@string/kelvin" />
+            </RadioGroup>
+
+            <TextView style="@style/LabelText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/to_label" />
+            <RadioGroup android:id="@+id/toGroup" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal" android:checkedButton="@+id/toF">
+                <RadioButton android:id="@+id/toC" style="@style/UnitOption" android:text="@string/celsius" />
+                <RadioButton android:id="@+id/toF" style="@style/UnitOption" android:text="@string/fahrenheit" />
+                <RadioButton android:id="@+id/toK" style="@style/UnitOption" android:text="@string/kelvin" />
+            </RadioGroup>
+
+            <android.widget.Button android:id="@+id/btnConvert" style="@style/ActionButton"
+                android:layout_marginTop="16dp" android:text="@string/convert" />
+            <LinearLayout android:id="@+id/resultBox" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal"
+                android:visibility="gone" android:gravity="center_vertical" android:padding="14dp"
+                android:background="@drawable/panel_neutral">
+                <ImageView android:id="@+id/resultIcon" android:layout_width="36dp" android:layout_height="36dp"
+                    android:src="@drawable/ic_thermometer" android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+                    <TextView style="@style/LabelText" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:text="@string/result_label" />
+                    <TextView android:id="@+id/resultText" style="@style/TitleText" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" />
+                </LinearLayout>
+            </LinearLayout>
+            <Button android:id="@+id/btnSave" style="@style/ActionButton"
+                android:layout_marginTop="10dp" android:visibility="gone" android:text="@string/save_conversion" />
+            <Button android:id="@+id/btnHistory" style="@style/ActionButton"
+                android:layout_marginTop="8dp" android:text="@string/history" />
+            <Button android:id="@+id/btnSettings" style="@style/ActionButton"
+                android:layout_marginTop="8dp" android:text="@string/settings" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
